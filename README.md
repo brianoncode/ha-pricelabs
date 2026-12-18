@@ -2,12 +2,14 @@
 
 An unofficial, read-only custom integration for the [PriceLabs Customer API](https://developers.pricelabs.co/customer-api/api-reference/overview). Display your rental reservations, actual booked rental revenue, and recommended nightly pricing in Home Assistant. Supports any PriceLabs-connected channel/PMS that supplies reservation data, with a separate configuration entry for each listing.
 
+[![Open your Home Assistant instance and add PriceLabs as a custom integration repository](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=brianoncode&repository=ha-pricelabs&category=integration)
+
 **Status: initial 0.1.0 development release.** The API contract and parsing are covered by unit tests; live Home Assistant testing is required before relying on it in production.
 
 ## Installation
 
 1. In PriceLabs Account Settings → API Details, enable the Customer API and obtain a key. [API access](https://help.pricelabs.co/portal/en/kb/articles/pricelabs-api) may incur a per-listing monthly charge. The built-in ChatGPT connection is not an API key.
-2. In Home Assistant Marketplace (HACS on older versions), add this repository as a **custom repository**, category **Integration**: `https://github.com/brianoncode/ha-pricelabs`. Install PriceLabs and restart Home Assistant. Alternatively, copy `custom_components/pricelabs` into your HA configuration directory and restart.
+2. Click the Home Assistant badge above to open this repository in Marketplace/HACS, or manually add it as a **custom repository**, category **Integration**: `https://github.com/brianoncode/ha-pricelabs`. Install PriceLabs and restart Home Assistant. Alternatively, copy `custom_components/pricelabs` into your HA configuration directory and restart.
 3. From Settings → Devices & services → Add integration, choose **PriceLabs**.
 4. Enter the Customer API key and select a listing. Set its IANA time zone (e.g. `America/Los_Angeles`) and scheduled check-in/checkout times (24-hour HH:MM). The default is 16:00/11:00. Enable or disable the optional 90-day pricing forecast.
 5. Repeat for additional listings. Use the integration's Reconfigure menu to change schedule settings or disable price forecasts later.
