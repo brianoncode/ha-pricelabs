@@ -6,6 +6,9 @@ An unofficial, read-only custom integration for the [PriceLabs Customer API](htt
 
 **Status: initial 0.1.0 development release.** The API contract and parsing are covered by unit tests; live Home Assistant testing is required before relying on it in production.
 
+> [!NOTE]
+> **AI-generated project:** The initial implementation, tests, and documentation were written by OpenAI's ChatGPT under the repository owner's direction. This project is experimental; please review the code and validate it in your own environment before relying on it.
+
 ## Installation
 
 1. In PriceLabs Account Settings → API Details, enable the Customer API and obtain a key. [API access](https://help.pricelabs.co/portal/en/kb/articles/pricelabs-api) may incur a per-listing monthly charge. The built-in ChatGPT connection is not an API key.
