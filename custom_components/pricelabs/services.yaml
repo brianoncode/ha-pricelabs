@@ -1,0 +1,14 @@
+get_reservations:
+  fields:
+    listing_id:
+      required: true
+      selector:
+        text:
+    pms:
+      required: true
+      selector:
+        text:
+    reservation_id:
+      required: false
+      selector:
+        text:

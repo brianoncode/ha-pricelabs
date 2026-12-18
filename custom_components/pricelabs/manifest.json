@@ -1,0 +1,12 @@
+{
+  "domain": "pricelabs",
+  "name": "PriceLabs",
+  "codeowners": ["@brianoncode"],
+  "config_flow": true,
+  "documentation": "https://github.com/brianoncode/ha-pricelabs",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/brianoncode/ha-pricelabs/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

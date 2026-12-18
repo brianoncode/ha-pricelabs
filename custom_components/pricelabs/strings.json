@@ -1,0 +1,91 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect PriceLabs",
+        "description": "Enter a Customer API key from PriceLabs Account Settings \u2192 API Details. API access may incur a per-listing fee.",
+        "data": {
+          "api_key": "Customer API key"
+        }
+      },
+      "listing": {
+        "title": "Select a listing",
+        "description": "Add a separate integration entry for each listing. Set its local timezone and normal check-in/checkout times (24-hour HH:MM). Revenue calendars represent scheduled stays, not actual physical occupancy.",
+        "data": {
+          "listing": "Listing",
+          "time_zone": "IANA timezone",
+          "check_in": "Check-in time",
+          "check_out": "Checkout time",
+          "include_prices": "Include nightly price forecast"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reconnect PriceLabs",
+        "data": {
+          "api_key": "Customer API key"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure listing schedule",
+        "description": "Change the listing time zone, scheduled arrival/departure times or the optional pricing forecast.",
+        "data": {
+          "time_zone": "IANA timezone",
+          "check_in": "Check-in time",
+          "check_out": "Checkout time",
+          "include_prices": "Include nightly price forecast"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The API key was rejected or Customer API access is not enabled.",
+      "cannot_connect": "Unable to connect to the PriceLabs API.",
+      "no_listings": "No listings were returned by PriceLabs.",
+      "invalid_listing": "The selected listing is unavailable.",
+      "invalid_schedule": "Enter a valid IANA timezone and local check-in/checkout times.",
+      "reservation_access": "PriceLabs denied access to reservation data for this listing. Check Customer API access and permissions."
+    },
+    "abort": {
+      "already_configured": "This listing is already configured.",
+      "reauth_successful": "PriceLabs reconnected.",
+      "reconfigure_successful": "PriceLabs reconfigured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "current_reservation_revenue": {
+        "name": "Current reservation revenue"
+      },
+      "next_reservation_revenue": {
+        "name": "Next reservation revenue"
+      },
+      "recommended_nightly_rate": {
+        "name": "Recommended nightly rate"
+      }
+    },
+    "calendar": {
+      "reservations": {
+        "name": "Reservations"
+      }
+    }
+  },
+  "services": {
+    "get_reservations": {
+      "name": "Get reservations",
+      "description": "Return read-only confirmed reservation financial data, optionally matched by exact PMS reservation ID or booking channel confirmation code.",
+      "fields": {
+        "listing_id": {
+          "name": "Listing ID",
+          "description": "PriceLabs listing ID."
+        },
+        "pms": {
+          "name": "PMS",
+          "description": "PriceLabs PMS or channel key, e.g. airbnb."
+        },
+        "reservation_id": {
+          "name": "Reservation ID",
+          "description": "Optional exact PMS reservation ID or channel confirmation code."
+        }
+      }
+    }
+  }
+}
