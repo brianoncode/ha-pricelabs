@@ -84,4 +84,10 @@ python -m compileall -q custom_components
 
 Tests use fabricated listings/IDs and no live API credentials. Contributions and issues are welcome. Do not include credentials, real reservation codes, guest information or real financial data in issues/tests.
 
-This project is independent of PriceLabs and Home Assistant. Licensed under MIT.
+This project is independent of PriceLabs and Home Assistant. The integration code is licensed under MIT.
+
+### Branding
+
+The PriceLabs icon and wordmark bundled in `custom_components/pricelabs/brand/` are from the [official PriceLabs website](https://hello.pricelabs.co/press/) and are used solely to identify the service this integration connects to. These assets and their associated trademarks remain the property of their respective owners and are not covered by this project's MIT license. Their use does not imply affiliation, sponsorship, or endorsement.
+
+Home Assistant 2026.3 or later can display these bundled brand images automatically.
